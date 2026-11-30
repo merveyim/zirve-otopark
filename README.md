@@ -114,7 +114,7 @@ Toolchain: STM32CubeIDE, STM32Cube FW_F4 V1.28.3.
 
 ## Team
 
-Developed as a team project; hardware setup, firmware and testing were carried out jointly by all team members.
+Developed as a team project; hardware setup, firmware and testing were carried out jointly by Ezgi Yüksel and Merve Uysal.
 
 ---
 
